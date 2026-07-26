@@ -1,17 +1,39 @@
-# 💫 About Me:
-I am a passionate and motivated aspiring Data Analyst dedicated to transforming raw data into meaningful business insights. As a recent B.Tech graduate in Computer Science Engineering, I analyze, clean, and visualize data to uncover trends, solve business problems, and support data-driven decision-making. Through hands-on projects, I have built interactive dashboards, performed exploratory data analysis (EDA), designed insightful reports, and leveraged SQL, Power BI, Microsoft Excel, and Python to deliver actionable insights. I continuously expand my technical expertise, explore new analytical techniques, and strengthen my problem-solving abilities by working on real-world projects. This GitHub profile showcases my portfolio, where I demonstrate my technical skills, document my learning journey, and share projects that reflect my commitment to continuous growth. I am actively seeking an opportunity as a Data Analyst where I can apply my analytical skills, collaborate with experienced professionals, drive data-informed decisions, and contribute to solving real business challenges through data.
+### Hi there, I'm Ashmit! 👋
 
-## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000.svg?logo=vercel&logoColor=white)](https://ashmit-srivastava-portfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashmit-srivastava0208/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ashking020804) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashmitsrivastava0208@gmail.com)
+<img align='right' src="https://media.giphy.com/media/qgQUggAC3Pft6/giphy.gif" width="230">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ashgithub0208&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ashgithub0208&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ashgithub0208&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🚀 About Me
+I'm **Ashmit Srivastava**, a final-year B.Tech Computer Science & Engineering student at SOA University (ITER), Bhubaneswar, graduating in 2026. I'm actively seeking a **Data Analyst** role, and I'm passionate about turning raw data into clear, actionable insights through SQL, Python, and interactive BI dashboards. My final year research project on clinical text classification deepened my interest in NLP, and I enjoy applying that same analytical rigor to business and sports data alike.
 
----
-[![](https://komarev.com/ghpvc/?username=ashgithub0208&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🔭 My Interests
+- **Data Analysis & Business Intelligence:** Building dashboards that tell a clear story with data.
+- **Sports Analytics:** Digging into performance datasets for data-driven insights.
+- **NLP & Machine Learning:** Applying classical ML and transformer-based models to real-world text data.
+- **Generative AI:** Exploring RAG pipelines and prompt engineering for practical GenAI applications.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠 Skills
+- **Programming Languages:** SQL, Python, Java
+- **Data Analysis/Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel
+- **Machine Learning/NLP:** Scikit-Learn, BioClinicalBERT, FAISS, TF-IDF/PCA, SVM, Random Forest, XGBoost
+- **Backend/Frameworks:** Java, Spring Boot
+- **Generative AI:** Retrieval Augmented Generation (RAG), Prompt Engineering
+- **Certifications:** Oracle Generative AI Certified Professional, HackerRank Java (Basic)
+
+## 📌 Featured Projects
+- 🩺 **[Clinical Text Classification (Final Year Research Project)]()** — NLP-based clinical text classifier using BioClinicalBERT, FAISS-based RAG, and classical ML models; achieved 96.8% accuracy on the MTSamples dataset.
+- ⚽ **[Lionel Messi Club Career Goals Dashboard]()** — End-to-end Power BI dashboard built on a 704-row dataset using DAX and Power Query, with Barcelona-themed visual design.
+- 💳 **[Credit Card Financial Dashboard]()** — Power BI dashboard on a PostgreSQL-backed ETL pipeline, analyzing $56.5M in reported revenue.
+- 🛒 **[SuperSales Dashboard]()** — Power BI dashboard analyzing ~$1.57M in sales across 5,901 records.
+- 📊 **[Ecommerce Sales Dashboard]()** — Sales performance dashboard with a documented GitHub README.
+- 📈 **[Job Market Intelligence Dashboard]()** — Excel-based dashboard built on realistic fresher job-posting data.
+
+> 🏗️ Actively growing this portfolio through a structured roadmap covering SQL, Python, and BI tools — including upcoming work in Tableau and the PL-300 (Power BI) certification.
+
+## 📫 How to Reach Me
+[![Email](https://img.shields.io/badge/Email-ashmitsrivastava0208%40gmail.com-red?style=flat&logo=gmail&logoColor=white)](mailto:ashmitsrivastava0208@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashmit--srivastava0208-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ashmit-srivastava0208/)
+[![GitHub](https://img.shields.io/badge/GitHub-ashgithub0208-black?style=flat&logo=github)](https://github.com/ashgithub0208)
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=ashgithub0208&show_icons=true"></p>
+
+❤ By Ashmit Srivastava
